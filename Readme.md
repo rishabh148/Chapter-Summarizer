@@ -1,36 +1,27 @@
-# Bring-Your-Own-PDF Q&A Chatbot (Llama 3 & Hugging Face)
+# Chapter Summariser
 
-A fully free-to-run, Streamlit-based Retrieval-Augmented Generation (RAG) application. This app allows users to upload their own PDF documents through the UI and chat with them instantly. 
+A fast, Streamlit-based application that allows users to upload PDF chapters and generate instant, high-quality summaries. 
 
-It leverages **Groq** for lightning-fast inference using the **Llama 3** model, and offloads the heavy lifting of document embeddings to the cloud using the free **Hugging Face Inference API**—meaning it runs smoothly without draining your local machine's resources.
+It leverages **Groq** (Llama 3) for lightning-fast text generation and the **Hugging Face Inference API** for free, cloud-based document embeddings, keeping the app lightweight and fast.
 
-## Features
+## Key Features
 
-* **Bring Your Own Data:** An intuitive drag-and-drop UI to upload multiple PDF documents directly in the browser.
-* **100% Free Cloud Embeddings:** Uses the Hugging Face Inference API (`all-MiniLM-L6-v2`) to generate document vectors in the cloud at zero cost.
-* **Lightning-Fast Inference:** Powered by ChatGroq (`llama-3.1-8b-instant`) for incredibly fast and accurate conversational responses.
-* **Smart Text Chunking:** Uses LangChain's `RecursiveCharacterTextSplitter` to break down large PDFs into digestible context windows.
-* **Source Transparency:** Includes an expandable section that displays the exact document chunks used to generate the LLM's answer.
+* **Instant Summarization:** Drag-and-drop UI to easily upload PDF chapters and get concise summaries.
+* **High Performance:** Powered by Llama 3 via ChatGroq for rapid inference.
+* **Zero Local Overhead:** Offloads heavy vector embeddings to the cloud using Hugging Face (`all-MiniLM-L6-v2`).
 
 ## Tech Stack
 
-* **Frontend:** Streamlit
-* **Framework:** LangChain
-* **LLM:** Llama 3 (via Groq API)
-* **Embeddings:** Hugging Face Inference API
-* **Vector Database:** FAISS
+Streamlit | LangChain | Groq API (Llama 3) | Hugging Face | FAISS
 
-## Prerequisites
+## Quick Start
 
-Before running this application, ensure you have the following:
+**1. Prerequisites**
+* Python 3.8+
+* Free API keys: [Groq](https://console.groq.com/) & [Hugging Face](https://huggingface.co/settings/tokens)
 
-* Python 3.8 or higher
-* A free [Groq API Key](https://console.groq.com/)
-* A free [Hugging Face Access Token](https://huggingface.co/settings/tokens) (Read access is sufficient)
-
-## Installation
-
-**1. Clone the repository**
+**2. Installation**
 ```bash
-git clone [https://github.com/rishabh148/bring-your-own-pdf.git](https://github.com/rishabh148/bring-your-own-pdf.git)
-cd bring-your-own-pdf.git
+git clone [https://github.com/rishabh148/chapter-summariser.git](https://github.com/rishabh148/chapter-summariser.git)
+cd chapter-summariser
+```
